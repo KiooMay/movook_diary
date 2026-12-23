@@ -5,6 +5,7 @@ import './library-extras.mjs';
 import './selected-count.mjs';
 import './password-recovery.mjs';
 import './cover-zoom.mjs';
+import './done-status.mjs';
 function clean(){
   const el=document.querySelector('#insights');
   if(!el)return;
